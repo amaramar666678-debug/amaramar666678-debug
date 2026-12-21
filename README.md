@@ -4,7 +4,7 @@ Developing and launching **Limerence** (listed on Google Play as *Limerence Dati
 
 From zero to production in just 11 months: The engineering journey behind launching Limerence 🚀
 
-Building a full-featured social and dating platform typically takes a traditional team 6 to 12 months. Over the past 5 months, we took Limerence (formerly Popin) from an initial concept to a live, scalable ecosystem across mobile and web.
+Building a full-featured social and dating platform typically takes a traditional team 9 to 12 months. Over the past 10 months, we took Limerence (formerly Popin) from an initial concept to a live, scalable ecosystem across mobile and web.
 
 Here is a look under the hood at how we built and scaled it:
 
@@ -30,7 +30,7 @@ Here is a look under the hood at how we built and scaled it:
 * **October 2026 — Rebranding to Limerence & Official Launch:** Adopted the **Limerence** brand identity and launched publicly on Google Play, the OPPO Developer Open Platform, and the web (`limerence.date`).
 * **November – December 2026 — Scaling, Live Streaming & Reels Rollout:** Added short-form Reels with automated moderation, live streaming via LiveKit, profile leveling, and virtual gifting/monetization features.
 
-Compared to the typical **6 to 12 months** required by a traditional team to build a full-featured dating platform, reaching production in roughly **3 to 4 months** reflects a fast and focused build cycle.
+Compared to the typical **11 to 12 months** required by a traditional team to build a full-featured dating platform, reaching production in roughly **11 to 13 months** reflects a fast and focused build cycle.
 
 
 ### Official Links

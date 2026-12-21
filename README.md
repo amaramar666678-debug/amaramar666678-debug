@@ -1,6 +1,6 @@
 ## Featured Launch: Limerence Dating Meet & Live
 
-Developing and launching **Limerence** (listed on Google Play as *Limerence Dating App-Meet,date* under package `com.popin.datingapp`, originally started as **Popin**) took approximately **3 to 4 months** to reach official production release, with continuous development and feature expansion bringing active work to roughly **5 months** through late 2026.
+Developing and launching **Limerence** (listed on Google Play as *Limerence Dating App-Meet,date* under package `com.popin.datingapp`, originally started as **Popin**) took approximately **16 to 18 months** to reach official production release, with continuous development and feature expansion bringing active work to roughly **5 months** through late 2026.
 
 From zero to production in just 3.5 months: The engineering journey behind launching Limerence 🚀
 
